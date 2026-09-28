@@ -1,5 +1,4 @@
 __**Student Registration Website**__
-<img width="736" height="414" alt="profile" src="https://github.com/user-attachments/assets/f316d56d-f519-4119-ac1a-bff3c62ae5f2" />
 
 About the Project
 
